@@ -1,0 +1,1 @@
+Test hook. While this file exists, the detect job in ci.yml fails on purpose.
