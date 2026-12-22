@@ -1,2 +1,9 @@
 # docs-skip-demo
-Test: skip the slow CI job when a pull request changes documents only
+
+Test repository. It shows how a pull request that changes documents only can skip the slow CI job, while both CI jobs stay required on `main`.
+
+- `.github/workflows/ci.yml` has three jobs: `detect`, `fast` and `slow`.
+- `fast` and `slow` are required checks on `main`. `detect` is not.
+- Documents = anything under `docs/` and any `*.md` file.
+
+All content here is made up.
